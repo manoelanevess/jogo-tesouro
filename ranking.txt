@@ -1,0 +1,8 @@
+Manoela;40
+Maria;0
+Victor;60
+Manoela;50
+Matheus;80
+Joana;110
+Joao;70
+larissa;70

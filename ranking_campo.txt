@@ -1,0 +1,3 @@
+Manoela;220
+Victor;40
+Matheus;20
